@@ -1,4 +1,4 @@
-# Hi, I'm Majid Hamzelo
+# Hi, I'm Rey Hamzelo
 
 ### Senior SQL Server DBA | High Availability | Performance Tuning | Automation
 
