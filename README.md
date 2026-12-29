@@ -122,5 +122,5 @@ each solution.
 
 ## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/majidhamzelo/)
-- [Email](mailto:majeedhamzeloo@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/reymondhamzelo/)
+- [Email](mailto:reymondhamzelo@gmail.com)
